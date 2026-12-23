@@ -413,6 +413,7 @@ Abaixo você encontrará conteúdos para te guiar e ajudar a se tornar um profis
 - [Null Byte](https://www.youtube.com/c/NullByteWHT) - Segurança cibernética para hackers éticos e cientistas da computação.
 - [LiveOverflow](https://www.youtube.com/c/LiveOverflow) - Envolve hacking, vídeos de gravação e capture the flags.
 - [The PC Security Channel](https://www.youtube.com/c/thepcsecuritychannel) - Segurança do Windows, notícias sobre malware e tutoriais.
+- [CSN CyberSecurity News](https://www.youtube.com/@CyberSecurityNewsNetwork/live) - Notícias de cibersegurança ao vivo 24/7 (em inglês): vazamentos de dados, ransomware, quedas de serviços e novas CVEs.
 
 ## 🔎 Ferramentas de busca
 
